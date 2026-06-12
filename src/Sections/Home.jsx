@@ -1,5 +1,5 @@
 import TypeIt from "typeit-react";
-import 'animate.css';
+import "animate.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { library } from "@fortawesome/fontawesome-svg-core";
 import { fab } from "@fortawesome/free-brands-svg-icons";
@@ -15,7 +15,9 @@ export default function Home() {
         <p className="text-xl font-bricolageSB uppercase mb-2 tracking-widest">こんにちは 👋🏻, saya</p>
         <div className="relative mb-4">
           <h1 className="text-xl md:text-7xl font-unboundedSB bg-white px-8 py-4 border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] -rotate-2 inline-block uppercase">
-            Bagus <span className="md:inline-block animate__animated animate__pulse animate__infinite animate__slow text-black md:text-8xl md:bg-linear-to-r md:from-warna-g2 md:to-warna-hijau md:bg-clip-text md:text-transparent">Fakhry</span> Azzam
+            Bagus{" "}
+            <span className="md:inline-block animate__animated animate__pulse animate__infinite animate__slow text-black md:text-8xl md:bg-linear-to-r md:from-warna-g2 md:to-warna-hijau md:bg-clip-text md:text-transparent">Fakhry</span>{" "}
+            Azzam
           </h1>
         </div>
         <div className="flex justify-center items-start -mt-2">
@@ -48,7 +50,7 @@ export default function Home() {
       </div>
       <div className="mt-12 flex flex-wrap justify-center gap-4 px-4">
         <a
-          href=""
+          href="https://wa.me/628990011976"
           className="bg-warnabiru-terang text-white font-unboundedSB px-6 py-3 border-4 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all flex items-center gap-2 uppercase"
         >
           Hubungi Via WhatsApp
@@ -64,7 +66,7 @@ export default function Home() {
       </div>
       <button className="absolute bottom-10 animate__animated animate__bounce animate__infinite animate__slow bg-warna-g2 p-2 border-4 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] cursor-pointer hover:bg-white transition-colors">
         <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="4" d="M19 9l-7 7-7-7"></path>
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="4" d="M19 9l-7 7-7-7"></path>
         </svg>
       </button>
     </section>
