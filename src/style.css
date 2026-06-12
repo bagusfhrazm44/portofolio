@@ -1,0 +1,119 @@
+/* BRICOLAGE */
+@font-face {
+  font-family: "bricolageReg";
+  src: url("./assets/fonts/bricolage/BricolageGrotesque-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "bricolageSB";
+  src: url("./assets/fonts/bricolage/BricolageGrotesque-SemiBold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "bricolageBold";
+  src: url("./assets/fonts/bricolage/BricolageGrotesque-Bold.ttf") format("truetype");
+}
+
+/* UNBOUNDED */
+@font-face {
+  font-family: "unboundedReg";
+  src: url("./assets/fonts/unbounded/Unbounded-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "unboundedSB";
+  src: url("./assets/fonts/unbounded/Unbounded-SemiBold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "unboundedBold";
+  src: url("./assets/fonts/unbounded/Unbounded-Bold.ttf") format("truetype");
+}
+
+/* galgovf */
+@font-face {
+  font-family: "galgovf";
+  src: url("./assets/fonts/galgovf/GalgoVF.ttf") format("truetype");
+}
+
+/* Dela Gotich */
+@font-face {
+  font-family: "delagotich";
+  src: url("./assets/fonts/Delagotich/DelaGothicOne-Regular.ttf") format("truetype");
+}
+
+/* IMPORT TAILWINDCSS */
+@import "tailwindcss";
+@import "animate.css";
+
+/* CUSTOME */
+@theme {
+  /* bricolage */
+  --font-bricolageReg: "bricolageReg";
+  --font-bricolageSB: "bricolageSB";
+  --font-bricolageBold: "bricolageBold";
+
+  /* unbounded */
+  --font-unboundedReg: "unboundedReg";
+  --font-unboundedSB: "unboundedSB";
+  --font-unboundedBold: "unboundedBold";
+
+  /* galgovf */
+  --font-galgovf: "galgovf";
+
+  /* Dela Gothic */
+  --font-delagothic: "delagotich";
+
+  /* WARNA */
+  --color-warna-pink: #ef476f;
+  --color-warna-kuning: #ffd166;
+  --color-warna-hijau: #06d6a0;
+  --color-warnabiru-terang: #118ab2;
+  --color-warnabiru-gelap: #073b4c;
+
+  /* warna gradient */
+  --color-warna-g1: #8338ec;
+  --color-warna-g2: #3a86ff;
+  --color-warna-g3: #ffb703;
+  --color-warna-g4: #d9ed92;
+  --color-warna-g5: #99d98c;
+
+  /* ANIMATE GOYANG */
+  --animate-myswing: swings 3s ease-in-out infinite;
+
+  @keyframes swings {
+    0% {
+      transform: rotate(-2deg);
+    }
+
+    50% {
+      transform: rotate(2deg);
+    }
+
+    100% {
+      transform: rotate(-2deg);
+    }
+  }
+
+  --animate-marquee: marquee 20s linear infinite;
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@utility animate-pulse-css {
+  animation: pulse;
+}
+
+@utility paused {
+  animation-play-state: paused;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
